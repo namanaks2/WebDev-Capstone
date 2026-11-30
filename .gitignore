@@ -1,0 +1,25 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+npm-debug.log*
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Local AI tooling
+.kilo/

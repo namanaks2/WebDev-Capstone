@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Public Sans", "Segoe UI", Arial, sans-serif;
+    --font-serif: "Source Serif 4", Georgia, serif;
+}
+
+:root {
+    color-scheme: light;
+    font-family: var(--font-sans);
+    color: #1c2b3a;
+    background: #f6f7f5;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+    scroll-padding-top: 1.5rem;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+    color: #ffffff;
+    background: #254471;
+}
